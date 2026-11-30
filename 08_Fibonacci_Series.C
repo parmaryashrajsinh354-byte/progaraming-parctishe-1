@@ -3,30 +3,18 @@
 
 void main()
 {
-    int n, i;
-    int first = 0, second = 1, next;
-
+    int n, i, a = 0, b = 1, c;
     clrscr();
 
     printf("Enter number of terms: ");
     scanf("%d", &n);
 
-    printf("Fibonacci Series: ");
-
-    for (i = 1; i <= n; i++)
+    for(i = 1; i <= n; i++)
     {
-        if (i == 1)
-            next = first;
-        else if (i == 2)
-            next = second;
-        else
-        {
-            next = first + second;
-            first = second;
-            second = next;
-        }
-
-        printf("%d ", next);
+        printf("%d ", a);
+        c = a + b;
+        a = b;
+        b = c;
     }
 
     getch();
